@@ -1,4 +1,4 @@
-import imageUrl from "/assets/images/avatar-icon.png"
+import imageUrl from "../assets/images/avatar-icon.png"
 import { FiLogOut } from "react-icons/fi";
 import { useEffect, useState } from "react";
 import { Link, NavLink, useNavigate } from "react-router-dom";
